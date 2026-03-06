@@ -1,0 +1,21 @@
+<div class="p-10">
+    <h2 class="text-3x1 font-bold mb-6">Gerenciar Cadastros</h2>
+
+
+<div class="grid gap-4">
+    <div *ngFor="let usuario of usuarios; let i= index" class="bg-white shadow rounded-x-1 p-5 flex justify-between items-center">
+
+        <div>
+            <p class="font-bold">{{usuario.name}}</p>
+            <p class="text-gray-500">{{usuario.email}}</p>
+            <p class="text-sm">Status: {{usuario.status}}</p>
+        </div>
+
+        <button
+        *ngIf="usuario.statis === 'pendente' " (click)="aprovarUsuario(i)"
+        class="bg-gray-500 text-white px-4 py-4 py-2 rounded"> Aprovar
+        </button>
+    </div>
+</div>
+
+</div>
